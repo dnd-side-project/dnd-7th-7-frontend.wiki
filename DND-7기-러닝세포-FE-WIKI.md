@@ -1,1 +1,1 @@
-DND 7기 러닝세포 FE WIKI탭입니다.
+DND 7기 러닝세포 FE WIKI 탭입니다.
