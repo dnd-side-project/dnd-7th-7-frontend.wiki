@@ -1,1 +1,0 @@
-[DND] Github로 프로젝트 관리하기 - ZenHub 사용법 [(링크)](https://blog.dnd.ac/githhub-zenhub/)
