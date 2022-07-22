@@ -1,0 +1,1 @@
+custom template을 통한 규격화
